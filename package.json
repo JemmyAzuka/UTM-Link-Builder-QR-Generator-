@@ -1,0 +1,9 @@
+{
+  "name": "mima-utm-link-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free browser-based UTM link builder and QR generator",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
+
