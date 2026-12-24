@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171923">
+  <meta name="description" content="Build campaign-tagged URLs and export QR codes instantly with MIMA Labs' free UTM Link Builder.">
+  <title>Free UTM Link Builder & QR Generator | MIMA Labs</title>
+  <link rel="stylesheet" href="utm-builder.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode/1.5.3/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="utm-builder.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/">MIMA<span>LABS</span></a><span class="free-tag">FREE GROWTH UTILITY</span></header>
+    <section class="intro"><p class="eyebrow">CAMPAIGN TOOLKIT / 001</p><h1>Make every<br><em>click count.</em></h1><p class="lede">Build trackable campaign links and matching QR codes in seconds. Everything runs in your browser.</p></section>
+    <section class="workspace" aria-label="UTM link builder">
+      <form id="utm-form" class="form-panel">
+        <div class="section-head"><span>01 / DESTINATION</span><span class="required">* REQUIRED</span></div>
+        <label for="url">Website URL <b>*</b></label><input id="url" type="url" placeholder="https://example.com/landing-page" required>
+        <div class="section-head second"><span>02 / CAMPAIGN DETAILS</span><span>ADD WHAT YOU KNOW</span></div>
+        <div class="grid">
+          <label>Source <b>*</b><input id="source" required placeholder="e.g. newsletter"></label>
+          <label>Medium <b>*</b><input id="medium" required placeholder="e.g. email"></label>
+          <label>Campaign<input id="campaign" placeholder="e.g. spring_launch"></label>
+          <label>Content<input id="content" placeholder="e.g. hero_cta"></label>
+          <label class="wide">Term <small>Optional keyword or audience</small><input id="term" placeholder="e.g. returning_customers"></label>
+        </div>
+        <p class="privacy">UTM values are added to your URL and stay on this device.</p>
+      </form>
+      <aside class="result-panel">
+        <div class="section-head"><span>03 / YOUR TRACKABLE LINK</span><span id="status">WAITING FOR DETAILS</span></div>
+        <div id="result" class="result" aria-live="polite">Your campaign URL will appear here as you fill in the fields.</div>
+        <div class="actions"><button id="copy" type="button" disabled>Copy link</button><button id="download-link" type="button" class="quiet" disabled>Download .txt</button></div>
+        <div class="qr-head"><div><p class="eyebrow">04 / TAKE IT OFFLINE</p><h2>Campaign QR</h2></div><button id="download-qr" type="button" class="quiet" disabled>Download PNG</button></div>
+        <div class="qr-wrap"><canvas id="qr" width="220" height="220" aria-label="QR code for campaign link"></canvas><p id="qr-hint">Add a valid URL, source, and medium to generate your QR code.</p></div>
+      </aside>
+    </section>
+    <footer><span>MIMA LABS · GROWTH TOOLS</span><span>Free to use. Built for better measurement.</span></footer>
+  </main>
+</body>
+</html>
+
